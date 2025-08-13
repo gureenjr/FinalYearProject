@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">FixError</string>
+    <string name="title_activity_login">LoginActivity</string>
+    <string name="title_activity_register">RegisterActivity</string>
+    <string name="title_activity_main">activity_main</string>
+    <string name="title_activity_profile_setup">ProfileSetupActivity</string>
+    <string name="title_activity_service_list">ServiceListActivity</string>
+    <string name="title_activity_service_adapter">ServiceAdapter</string>
+    <string name="title_activity_service">Service</string>
+    <string name="title_activity_technician_dashboard">TechnicianDashboardActivity</string>
+    <string name="title_activity_booking">BookingActivity</string>
+    <string name="title_activity_my_firebase_messaging_service">MyFirebaseMessagingService</string>
+    <string name="title_activity_booking_action_receiver">BookingActionReceiver</string>
+    <string name="title_activity_booking_adapter">BookingAdapter</string>
+    <string name="title_activity_flutterwave_utils">FlutterwaveUtils</string>
+    <string name="title_activity_payment">PaymentActivity</string>
+    <string name="title_activity_booking_details">BookingDetailsActivity</string>
+    <string name="price_format">NGN %.2f</string>
+    <string name="default_technician">Technician</string>
+    <string name="booking_date_format">%1$s at %2$s</string>
+    <string name="payment_success">Payment successful</string>
+    <string name="payment_error_unknown">Unknown payment error occurred</string>
+    <string name="payment_cancelled">Payment cancelled</string>
+    <string name="title_activity_notification_service">NotificationService</string>
+    <string name="title_activity_fix_error_app">FixErrorApp</string>
+    <string name="title_activity_badge_utils">BadgeUtils</string>
+    <string name="title_activity_home_owner_bookings">HomeOwnerBookingsActivity</string>
+    <string name="select_skill_default">Select Skill</string>
+    <string name="colorPrimary">#YourColorHex</string>
+    <string name="title_activity_homeowner_booking_adapter">HomeownerBookingAdapter</string>
+    <string name="title_activity_reviews_adapter">ReviewsAdapter</string>
+    <string name="title_activity_review">Review</string>
+    <string name="title_activity_flutterwave_verification_service">FlutterwaveVerificationService
+    </string>
+    <string name="title_activity_technician_profile">TechnicianProfileActivity</string>
+    <string name="title_activity_profile_adapter">ProfileAdapter</string>
+    <string name="title_activity_service_offering">ServiceOffering</string>
+    <string name="title_activity_portfolio_adapter">PortfolioAdapter</string>
+    <string name="select_service_default">Select a service</string>
+    <string name="title_activity_image_utils">ImageUtils</string>
+    <string name="title_activity_notification_list">NotificationListActivity</string>
+    <string name="title_activity_notification_model">NotificationModel</string>
+    <string name="title_activity_notification_adapter">NotificationAdapter</string>
+    <string name="title_activity_splash">SplashActivity</string>
+
+</resources>

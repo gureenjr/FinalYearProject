@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="skills_array">
+        <item>Select Skill</item>
+        <item>Plumbing</item>
+        <item>Electrical</item>
+        <item>Carpentry</item>
+        <item>Painting and Finishing</item>
+    </string-array>
+    <string-array name="services_array">
+        <item>Select service</item>
+        <item>Plumbing</item>
+        <item>Electrical</item>
+        <item>Carpentry</item>
+        <item>Painting</item>
+        <item>POP Design</item>
+        <item>Interior Design</item>
+    </string-array>
+</resources>
